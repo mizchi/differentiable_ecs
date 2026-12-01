@@ -21,3 +21,7 @@ description = "Game-agnostic parameter optimizer using CMA-ES for balance tuning
 source = "src"
 
 warnings = "-6-29-53-68"
+
+options(
+  "--moonbit-unstable-prebuild": "scripts/link-lapack.py",
+)
