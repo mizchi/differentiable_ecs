@@ -7,3 +7,7 @@ import {
 }
 
 source = "src"
+
+supported_targets = "+native+js"
+
+preferred_target = "js"
